@@ -7,8 +7,9 @@
 * Introduzione all'ingegneria del software: requisiti software, linguaggi di programmazione.
 
 ## Giorno 2
- * Introduzione alla programmazione ad oggetti. Sviluppo e design di una applicazione per la gestione di una scuola di danza.
- * Utilizzando il linguaggio di programmazione Java e il Framework di sviluppo Eclipse.
+ * Introduzione alla programmazione ad oggetti. 
+ * Design di una applicazione per la gestione di una scuola di danza, utilizzando UML-lite.
+ * Sviluppo di una applicazione per la gestione di una scuola di danza, utilizzando il linguaggio di programmazione Java e Framework di sviluppo Eclipse.
 
 ## Giorno 3
  * Introduzione all'HTML. Esempi di pagine web scritte in HTML. Sviluppo di una pagina web di esempio.
