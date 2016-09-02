@@ -14,4 +14,5 @@
 ## Giorno 3
  * Introduzione all'HTML. Esempi di pagine web scritte in HTML. Sviluppo di una pagina web di esempio.
 
-## Giorno 4
+## Giorno 4 e 5
+ * Introduzione al mondo delle applicazioni mobili Android. Piccoli esempi di applicazioni Android utilizzando il Framework Android Studio. 
